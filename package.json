@@ -1,0 +1,15 @@
+{
+  "name": "agent-checkin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local silent check-in proof of concept for desktop AI apps (Loomy adapter).",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "loomy": "node loomy-checkin.mjs",
+    "loomy:claim": "node loomy-checkin.mjs --claim"
+  }
+}
